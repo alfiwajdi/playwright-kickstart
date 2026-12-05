@@ -1,0 +1,23 @@
+{
+  "name": "playwright-kickstart",
+  "version": "1.0.0",
+  "description": "Zero to Automation Engineer - P0 Playwright Kickstart: your first 3 Playwright tests on saucedemo.com",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "setup-check": "playwright test tests/setup-check.spec.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^20.19.43",
+    "typescript": "^7.0.2"
+  }
+}
